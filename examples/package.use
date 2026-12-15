@@ -1,0 +1,2 @@
+media-video/ffmpeg gpl libaom svt-av1 x265
+media-libs/x265::natsume 10bit 12bit

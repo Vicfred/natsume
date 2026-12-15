@@ -1,0 +1,17 @@
+https://bugs.gentoo.org/869419
+
+Expose the POSIX ftello and fseeko declarations to the C utilities.
+Since 3.15 the applications can be built independently of the examples.
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -309,6 +309,10 @@
+   set(AOM_LIB_TARGETS ${AOM_LIB_TARGETS} aom_hwy)
+ endif()
+ 
++if(ENABLE_APPS OR ENABLE_EXAMPLES)
++  add_definitions(-D_POSIX_C_SOURCE=200112L)
++endif()
++
+ if(ENABLE_APPS)
+   # Only used by aomenc.
+   add_library(aom_encoder_stats OBJECT ${AOM_ENCODER_STATS_SOURCES})

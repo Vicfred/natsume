@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<!-- maintainer-needed -->
+	<use>
+		<flag name="10bit">Include the 10-bit HEVC encoder.</flag>
+		<flag name="12bit">Include the 12-bit HEVC encoder.</flag>
+		<flag name="cet">Enable Control-flow Enforcement Technology.</flag>
+		<flag name="numa">Support NUMA nodes using <pkg>sys-process/numactl</pkg>.</flag>
+		<flag name="vmaf">Enable VMAF using <pkg>media-libs/libvmaf</pkg>.</flag>
+	</use>
+	<upstream>
+		<remote-id type="github">Multicorewareinc/x265</remote-id>
+	</upstream>
+</pkgmetadata>

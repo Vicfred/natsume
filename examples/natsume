@@ -1,0 +1,4 @@
+=media-libs/svt-av1-4.3.1::natsume
+=media-libs/libaom-3.15.3::natsume
+=media-libs/x265-4.4::natsume
+media-video/ffmpeg
