@@ -14,7 +14,7 @@ Run as root on Gentoo with a current Gentoo repository.
 
 ```sh
 emerge -av app-eselect/eselect-repository dev-vcs/git
-eselect repository add natsume git https://github.com/vicfred/natsume.git
+eselect repository add natsume git https://codeberg.org/vicfred/natsume.git
 emaint sync -r natsume
 ```
 
@@ -53,6 +53,6 @@ Use `emaint sync -r natsume` or your normal `emerge --sync`. Sync updates ebuild
 
 ## Maintenance
 
-Run `pkgcheck scan` from the checkout with a current Gentoo tree. Update the relevant Manifest, examples and version checks together when bumping packages. Report issues on [GitHub](https://github.com/vicfred/natsume/issues) with the failing command and relevant build log.
+Run `pkgcheck scan` from the checkout with a current Gentoo tree. Update the relevant Manifest, examples and version checks together when bumping packages. Report issues on [Codeberg](https://codeberg.org/vicfred/natsume/issues) with the failing command and relevant build log.
 
 Ebuilds adapted from Gentoo under GPL-2. See COPYING. The upstream projects retain their respective licences.
